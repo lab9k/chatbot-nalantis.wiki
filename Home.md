@@ -1,0 +1,11 @@
+# CityNet
+
+De [officiële website](https://www.citynet.net/#) van CityNet en de [CityNet Sandbox](https://gent.digipolis.demo.miia.technology/) voor Stad Gent.
+
+Voorbeeld voor het uitvoeren van een query via curl:
+```bash
+curl --basic --user username:password \
+               --header "Content-Type: application/json" \
+               --header "Accept: application/json" \
+               --data '{ "query":".....", "docType":"digipolis" }' \
+               "https://gent.digipolis.demo.miia.technology/legal/services/v1/query"```
