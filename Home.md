@@ -8,4 +8,5 @@ curl --basic --user username:password \
                --header "Content-Type: application/json" \
                --header "Accept: application/json" \
                --data '{ "query":".....", "docType":"digipolis" }' \
-               "https://gent.digipolis.demo.miia.technology/legal/services/v1/query"```
+               "https://gent.digipolis.demo.miia.technology/legal/services/v1/query"
+```
