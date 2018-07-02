@@ -1,6 +1,6 @@
-# CityNet
+# Citynet
 
-De [officiële website](https://www.citynet.net/#) van CityNet en de [CityNet Sandbox](https://gent.digipolis.demo.miia.technology/) voor Stad Gent.
+De [officiële website](https://www.citynet.net/#) van Citynet en de [Citynet Sandbox](https://gent.digipolis.demo.miia.technology/) voor Stad Gent.
 
 Voorbeeld voor het uitvoeren van een query via curl:
 ```bash
