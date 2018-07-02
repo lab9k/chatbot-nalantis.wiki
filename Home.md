@@ -7,6 +7,7 @@ Voorbeeld voor het uitvoeren van een query via curl:
 curl --basic --user username:password \
                --header "Content-Type: application/json" \
                --header "Accept: application/json" \
-               --data '{ "query":".....", "docType":"digipolis" }' \
+               --data '{ "query":"Wat zijn de voorwaarden voor het aanvragen van subsidie voor kinderopvang?", "docType":"digipolis" }' \
                "https://gent.digipolis.demo.miia.technology/legal/services/v1/query"
 ```
+
