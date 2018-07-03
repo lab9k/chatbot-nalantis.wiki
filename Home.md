@@ -16,4 +16,4 @@ curl --basic --user username:password \
 ```
 
 # Dialogflow bot
-Een demo van de bot is [hier](https://bot.dialogflow.com/mia) te vinden.
+Een demo van de bot is [hier](https://bot.dialogflow.com/miia) te vinden.
