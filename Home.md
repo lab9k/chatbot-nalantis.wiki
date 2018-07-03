@@ -15,3 +15,5 @@ curl --basic --user username:password \
                "https://gent.digipolis.demo.miia.technology/legal/services/v1/query"
 ```
 
+# Dialogflow bot
+Een demo van de bot is (https://bot.dialogflow.com/fcdede07-ff8b-45b3-8b23-37ae0ed4fa02)[hier] te vinden.
