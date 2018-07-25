@@ -1,3 +1,8 @@
+Mogelijke vragen die iemand kan vragen:
++ Wat is het belastingreglement op de tweede verblijven 2019?
++ hoe wordt het burgerbudget toegekend?
++ Wat zijn de voorwaarden voor het aanvragen van subsidie voor kinderopvang?
+
 # Feedback Citynet
 
 [Feedback spreadsheet](https://docs.google.com/spreadsheets/d/1eH3B7dC7MSjM5RJHtsiqMeepdzvHi-di5VJLD1ZBV-s/edit#gid=967764322)
