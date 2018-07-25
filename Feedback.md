@@ -1,4 +1,4 @@
-Mogelijke vragen die iemand kan stellen:
+Voorbeeld vragen die iemand kan stellen:
 + Wat is het belastingreglement op de tweede verblijven 2019?
 + Hoe wordt het burgerbudget toegekend?
 + Wat zijn de voorwaarden voor het aanvragen van subsidie voor kinderopvang?
