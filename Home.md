@@ -3,7 +3,7 @@
 **Volg de [Lab9k git workflow](https://github.com/lab9k/Orga/blob/master/Project%20Management/Git%20branching%20stappenplan.md) en houdt u aan de ESLint regels van het project.**
 
 Bijna alles van **de bot kan zeer makkelijk lokaal getest en debugged** worden met curl (of postman). Aan de hand van volgende stappen:
-1. Je kan simpelweg je alle details in json formaat van request bekijken in Dialogflow. Voer eerst je test input in en klik dan op `DIAGNOSTIC INFO`.
+1. Je kan simpelweg alle details in json formaat van request bekijken in Dialogflow. Voer eerst je test input in en klik dan op `DIAGNOSTIC INFO`.
 
 ![image](https://user-images.githubusercontent.com/31000331/43321029-f778cdf0-91aa-11e8-90b2-e02ac4bd3f7c.png)
 
