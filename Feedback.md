@@ -10,6 +10,10 @@ Voorbeeld vragen die iemand kan stellen:
 Na de redeployment geeft Citynet vergelijkbaar goede antwoorden als in bovenstaand spreadsheet (behalve blad *Q3 2018*).
 Documenten in de json hebben geen link waarmee de pdf kan opgezocht worden, daarvoor hebben we dus steeds een paragraaf nodig (deze heeft een docUri veld). Dit brengt  soms ongewenste resultaten voor de chatbot teweeg.
 
+De API lijkt betrouwbaar het juiste of meest relevante document te vinden. De hoogst scorende paragraaf die gevonden wordt, bevat echter iets minder vaak het antwoord. Er zijn 2 vaak voorkomende gevallen. In het eerste geval vindt de API een goede zin of paragraaf. Deze is soms op een raar punt afgekapt, maar meestal is dit een degelijk antwoord op de gestelde vraag. In het tweede geval wordt als paragraaf de inleiding van het document geselecteerd, deze bevat dan allerlei titels en weinig volzinnen. Zo'n antwoorden voelen dan ook zeer raar aan bij het gebruiken van de chatbot.
+
+Algemeen kunnen we dus stellen dat een gebruiker een hoge kans lijkt te hebben om geholpen te worden door de bot, maar daarbij zal hij/zij misschien zelf een pdf moeten doorzoeken.
+
 # Algemeen feedback project
 
 Er zijn enkele situaties waar de bot minder goed werkt.
