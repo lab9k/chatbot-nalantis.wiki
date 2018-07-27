@@ -1,7 +1,7 @@
 # Benodigheden
 - [Heroku](https://signup.heroku.com/login) (gratis)
 - [Dialogflow](https://console.dialogflow.com/api-client/#/login) (gratis, enkel mogelijk met Google accounts)
-- [Facebook developer](https://developers.facebook.com) (gratis, word gekoppelt met Facebook account)
+- [Facebook developer](https://developers.facebook.com) (gratis, wordt gekoppelt met Facebook account)
 
 # Heroku
 
