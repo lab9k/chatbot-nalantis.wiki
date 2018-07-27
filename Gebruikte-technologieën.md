@@ -1,10 +1,8 @@
-# Technologieën
-
-## Chatbots met Dialogflow
+# Chatbots met Dialogflow
 
 Zie de [Dialogflow documentatie](https://dialogflow.com/docs/getting-started).
 
-## Natural language processing met Citynet
+# Natural language processing met Citynet
 
 De [officiële website](https://www.citynet.net/#) van Citynet en de [Citynet Sandbox](https://gent.digipolis.demo.miia.technology/) voor Stad Gent.
 
